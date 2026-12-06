@@ -1,0 +1,131 @@
+
+.checkout-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: white;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.checkout-logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #6c4ce3;
+    text-decoration: none;
+}
+
+.back-to-shop {
+    color: #6c4ce3;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.checkout-container {
+    max-width: 1100px;
+    margin: 55px auto;
+    padding: 0 25px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 45px;
+}
+
+.checkout-form-section,
+.checkout-summary-section {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+.checkout-form-section h1 {
+    margin: 8px 0;
+    font-size: 30px;
+}
+
+.checkout-description {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.checkout-form-section label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.checkout-form-section textarea {
+    width: 100%;
+    min-height: 130px;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    resize: vertical;
+    font: inherit;
+}
+
+.checkout-form-section textarea:focus {
+    outline: 2px solid #6c4ce3;
+    border-color: transparent;
+}
+
+.address-hint {
+    color: #777;
+    font-size: 13px;
+    margin: 10px 0 22px;
+}
+
+#placeOrderButton {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 9px;
+    background: #6c4ce3;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#placeOrderButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#checkoutMessage {
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.checkout-summary-section h2 {
+    margin-bottom: 25px;
+}
+
+.checkout-summary-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.checkout-total {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 2px solid #eee;
+    font-size: 20px;
+}
+
+@media (max-width: 750px) {
+    .checkout-container {
+        grid-template-columns: 1fr;
+        margin: 25px auto;
+        gap: 20px;
+    }
+
+    .checkout-header {
+        padding: 18px 5%;
+    }
+}

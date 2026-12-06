@@ -1,0 +1,196 @@
+
+/* ======================================
+   SHOP EASE - MY ORDERS PAGE
+====================================== */
+
+.orders-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.orders-header .logo {
+    font-size: 26px;
+    font-weight: 800;
+    color: #6c4ce3;
+    text-decoration: none;
+}
+
+.back-link {
+    color: #6c4ce3;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.orders-container {
+    max-width: 1050px;
+    min-height: 70vh;
+    margin: 50px auto;
+    padding: 0 25px;
+}
+
+.orders-heading {
+    margin-bottom: 35px;
+}
+
+.orders-heading h1 {
+    font-size: 34px;
+    color: #252238;
+    margin-bottom: 10px;
+}
+
+.orders-heading p {
+    color: #777;
+    font-size: 16px;
+}
+
+.orders-message {
+    padding: 20px;
+    text-align: center;
+    color: #777;
+    background: #ffffff;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.order-card {
+    background: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.order-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #eeeeee;
+    padding-bottom: 18px;
+    margin-bottom: 20px;
+}
+
+.order-number {
+    font-size: 19px;
+    font-weight: 700;
+    color: #29243d;
+}
+
+.order-date {
+    color: #888;
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+.order-status {
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: capitalize;
+    background: #fff3d6;
+    color: #946200;
+}
+
+.order-status.delivered {
+    background: #e2f7e9;
+    color: #218443;
+}
+
+.order-status.cancelled {
+    background: #ffe5e5;
+    color: #c0392b;
+}
+
+.order-status.shipped {
+    background: #e5edff;
+    color: #315bb5;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 0;
+    border-bottom: 1px solid #f2f2f2;
+}
+
+.order-item-name {
+    font-weight: 600;
+    color: #333;
+}
+
+.order-item-details {
+    color: #888;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.order-item-price {
+    font-weight: 700;
+    color: #6c4ce3;
+    white-space: nowrap;
+}
+
+.order-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    padding-top: 15px;
+}
+
+.shipping-address {
+    color: #777;
+    font-size: 14px;
+    max-width: 65%;
+}
+
+.order-total {
+    font-size: 19px;
+    font-weight: 800;
+    color: #6c4ce3;
+}
+
+.orders-footer {
+    text-align: center;
+    padding: 25px;
+    color: #888;
+    border-top: 1px solid #eeeeee;
+}
+
+@media (max-width: 600px) {
+    .orders-header {
+        padding: 18px 5%;
+    }
+
+    .orders-heading h1 {
+        font-size: 28px;
+    }
+
+    .order-card {
+        padding: 18px;
+    }
+
+    .shipping-address {
+        max-width: 100%;
+    }
+
+    .order-bottom {
+        flex-direction: column;
+    }
+}

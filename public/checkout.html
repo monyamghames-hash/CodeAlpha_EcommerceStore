@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | ShopEase</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/checkout.css">
+    <script src="js/checkout.js" defer></script>
+</head>
+<body>
+
+    <header class="checkout-header">
+        <a href="/" class="checkout-logo">ShopEase</a>
+        <a href="/" class="back-to-shop">Continue Shopping</a>
+    </header>
+
+    <main class="checkout-container">
+
+        <section class="checkout-form-section">
+            <p class="section-label">SECURE CHECKOUT</p>
+            <h1>Complete Your Order</h1>
+            <p class="checkout-description">
+                Please enter your delivery information.
+            </p>
+
+            <form id="checkoutForm">
+
+                <label for="shippingAddress">Shipping Address</label>
+
+                <textarea
+                    id="shippingAddress"
+                    name="shipping_address"
+                    placeholder="Enter your complete delivery address..."
+                    minlength="10"
+                    maxlength="500"
+                    required
+                ></textarea>
+
+                <p class="address-hint">
+                    Include your street, building, city, and other useful
+                    delivery details.
+                </p>
+
+                <button type="submit" id="placeOrderButton">
+                    Place Order
+                </button>
+
+                <p id="checkoutMessage" role="status"></p>
+
+            </form>
+        </section>
+
+        <section class="checkout-summary-section">
+            <h2>Your Order</h2>
+
+            <div id="checkoutItems">
+                <p>Loading your cart...</p>
+            </div>
+
+            <div class="checkout-total">
+                <span>Total</span>
+                <strong id="checkoutTotal">$0.00</strong>
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #eeedff, #e5ebff);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    color: #202638;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 430px;
+    text-align: center;
+}
+
+.logo {
+    display: inline-block;
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #202638;
+    margin-bottom: 25px;
+}
+
+.logo span {
+    color: #6256e8;
+}
+
+.auth-card {
+    background: white;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+.auth-card h1 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #858b9c;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.auth-card label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dddfea;
+    border-radius: 7px;
+    margin-bottom: 20px;
+    outline: none;
+    font-size: 14px;
+}
+
+.auth-card input:focus {
+    border-color: #6256e8;
+}
+
+.auth-card button {
+    width: 100%;
+    padding: 14px;
+    background: #6256e8;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.auth-card button:hover {
+    background: #4c40c8;
+}
+
+.auth-card button:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+.message {
+    margin-top: 15px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.switch-link {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 25px;
+    color: #777;
+}
+
+.switch-link a {
+    color: #6256e8;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 25px;
+    text-decoration: none;
+    color: #6256e8;
+    font-size: 14px;
+}
